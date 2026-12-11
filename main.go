@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"os"
 	"os/exec"
 )
@@ -23,9 +22,9 @@ func main() {
 		exec.Command("taskkill", "/F", "/IM", "php.exe").Run()
 		exec.Command("taskkill", "/IM", "phpstorm64.exe").Run()
 	default:
-		fmt.Println("start --------> запуск сервера")
-		fmt.Println("start --yii --> запуск сервера и программы")
-		fmt.Println("stop ---------> остановка сервера и отключение программы")
+		exec.Command("start --------> запуск сервера")
+		exec.Command("start --yii --> запуск сервера и программы")
+		exec.Command("stop ---------> остановка сервера и отключение программы")
 	}
 
 }
